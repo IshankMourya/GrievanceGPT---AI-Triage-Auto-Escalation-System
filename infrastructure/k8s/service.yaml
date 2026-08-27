@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: grievancegpt-backend-service
+spec:
+  type: ClusterIP
+  ports:
+  - port: 8000
+    targetPort: 8000
+  selector:
+    app: grievancegpt-backend
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: grievancegpt-frontend-service
+spec:
+  type: ClusterIP
+  ports:
+  - port: 3000
+    targetPort: 3000
+  selector:
+    app: grievancegpt-frontend

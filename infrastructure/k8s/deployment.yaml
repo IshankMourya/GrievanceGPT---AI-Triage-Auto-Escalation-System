@@ -1,0 +1,53 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: grievancegpt-backend
+  labels:
+    app: grievancegpt-backend
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: grievancegpt-backend
+  template:
+    metadata:
+      labels:
+        app: grievancegpt-backend
+    spec:
+      containers:
+      - name: backend
+        image: your-ecr-repo/grievancegpt-backend:latest
+        ports:
+        - containerPort: 8000
+        envFrom:
+        - configMapRef:
+            name: grievancegpt-config
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "250m"
+          limits:
+            memory: "512Mi"
+            cpu: "500m"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: grievancegpt-frontend
+  labels:
+    app: grievancegpt-frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: grievancegpt-frontend
+  template:
+    metadata:
+      labels:
+        app: grievancegpt-frontend
+    spec:
+      containers:
+      - name: frontend
+        image: your-ecr-repo/grievancegpt-frontend:latest
+        ports:
+        - containerPort: 3000

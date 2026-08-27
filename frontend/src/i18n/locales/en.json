@@ -1,0 +1,20 @@
+{
+  "app_name": "GrievanceGPT",
+  "tagline": "AI-Powered Voice-First Citizen Grievance Portal",
+  "sub_tagline": "File petitions in 22 Indian languages. Auto-routed, formally drafted, and proactively escalated.",
+  "file_grievance": "File New Grievance",
+  "track_status": "Track Complaint Status",
+  "voice_input": "Speak Your Grievance",
+  "stop_recording": "Stop Recording",
+  "listening": "Listening in your language...",
+  "suggested_dept": "AI Suggested Department",
+  "confidence": "Confidence",
+  "formal_draft": "AI Formatted Formal Petition",
+  "submit": "Submit Grievance to CPGRAMS",
+  "registration_no": "Registration Number",
+  "status": "Current Status",
+  "filed_on": "Filed Date",
+  "expected_by": "Expected Resolution",
+  "escalate_now": "Escalate Grievance Now",
+  "escalation_notice": "Official Appellate Escalation Notice"
+}

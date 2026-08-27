@@ -1,0 +1,16 @@
+{
+  "short_name": "GrievanceGPT",
+  "name": "GrievanceGPT - Citizen Voice Grievance Redressal",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#001A2C",
+  "theme_color": "#002B49",
+  "display": "standalone",
+  "orientation": "portrait"
+}
